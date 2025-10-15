@@ -1,4 +1,4 @@
-# system-ksi-gowy-magazyn.py
+# system-ksiegowy-magazyn.py
 konto = 0
 magazyn = {
     "rower": {"cena": 1000, "ilosc": 2},
