@@ -1,0 +1,1 @@
+# system-ksi-gowy-magazyn.py
